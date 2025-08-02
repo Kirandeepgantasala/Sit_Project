@@ -1,0 +1,141 @@
+<section>
+  <div #overlayElement id="overlay" [style.display]="isSideNavOpen ? 'block' : 'none'" (click)="closeNav()"></div>
+  <div #sideNavElement id="sideNav" [class.active]="isSideNavOpen">
+    <div class="logo">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/open-book--v2.png" alt="logo">
+      <h4>SIT Services</h4>
+      <span class="closebtn" (click)="closeNav()">✖</span>
+    </div>
+
+    <div class="submenu-font">
+      <a href="About us.html">About Us</a>
+      <a href="services.html" class="toggle-submenu" (click)="toggleSubmenu($event)">Services</a>
+      <div class="submenu">
+        <a href="services.html">As Student</a>
+        <a href="services.html">As Instructor</a>
+      </div>
+      <a href="Contact us.html">Contact Us</a>
+      <a href="Study Materials.html">Study Center</a>
+    </div>
+
+    <div class="contact-info-sidenav">
+      <p><img class="icon" src="/src/assets/Email.jpg" alt="email"/> SatishIt&#64;gmail.com</p>
+      <p><img class="icon" src="/src/assets/Call.jpg" alt="phone"/> +91 1243567980</p>
+    </div>
+  </div>
+</section>
+
+<button #scrollToTopBtn id="scrollToTop" title="Go to top">🡩</button>
+
+<section class="services">
+  <h1 class="box delay-1" style="color:#0b03f9;font-weight: bold;" id="#student">Our Services</h1>
+  <div class="card-wrapper">
+    <div #serviceCardElement class="card" (click)="flipCard($event)" *ngFor="let card of serviceCards; let i = index" [attr.data-aos]="'zoom-in'" [attr.data-aos-delay]="i * 100">
+      <div class="card-inner">
+        <div class="card-front">
+          <img [src]="card.image" [alt]="card.title">
+          <h2 style="font-weight: bold;">{{ card.title }}</h2>
+          <p>{{ card.frontText }}</p>
+        </div>
+        <div class="card-back">
+          <p>{{ card.backText }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container py-5">
+  <div class="row align-items-center">
+    <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+      <p class="highlight box1 delay-1">What's New</p>
+      <h1 class="main-title box2 delay-2">Master the skills to drive your career</h1>
+      <p class="desc box2 delay-3">
+        Get certified, master modern tech skills, and level up your career — whether you're starting out or a seasoned pro. 95% of LMS users say our expert-led content improved their skills significantly.
+      </p>
+      <button class="btn join-now mb-4 box delay-4" id="c-scale"><a href="Enrollment Form.html">Join Now</a></button>
+
+      <div class="row">
+        <div class="col-sm-6">
+          <div class="feature-card box2 delay-1" id="c-scale">
+            <div class="feature-icon">👨‍🏫</div>
+            <div>Stay motivated with engaging instructors</div>
+          </div>
+        </div>
+        <div class="col-sm-6">
+          <div class="feature-card box1 delay-2" id="c-scale">
+            <div class="feature-icon">📚</div>
+            <div>Access interactive course content 24/7</div>
+          </div>
+        </div>
+        <div class="col-sm-6">
+          <div class="feature-card box2 delay-3" id="c-scale">
+            <div class="feature-icon">📈</div>
+            <div>Track your progress with smart dashboards</div>
+          </div>
+        </div>
+        <div class="col-sm-6">
+          <div class="feature-card box1 delay-4" id="c-scale">
+            <div class="feature-icon">🎓</div>
+            <div>Get certified with 100+ certification courses</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-6 col-md-12 text-center">
+      <img src="learning.png" alt="Girl with book" class="girl-img box1 delay-1"/>
+    </div>
+  </div>
+</div>
+
+<section class="mentor-section">
+  <div class="container">
+    <div class="row d-flex mentor-row">
+      <div class="col-md-6 mentor-content">
+        <h2 class="box1 delay-1">Want to share your knowledge?</h2><br>
+        <h3 class="box2 delay-2"><strong>Join us as an Instructor</strong></h3>
+        <p class="box2 delay-3">High-definition video is video of higher resolution...</p>
+        <ul class="feature-list">
+          <li class="box1 delay-1">Access Your Class anywhere</li>
+          <li class="box1 delay-2">Flexible Course Plan</li>
+          <li class="box1 delay-3">Quality Assurance</li>
+          <li class="box1 delay-4">The Most World Class Instructors</li>
+        </ul>
+        <button class="btn join-now mb-4 box delay-4" id="c-scale">
+          <a href="Instructor Form.html">Join Now</a>
+        </button>
+      </div>
+
+      <div class="col-md-6 mentor-image text-center">
+        <img src="instructor.png" alt="Instructor Image" class="img-fluid box2 delay-2" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 text-center bg-white rounded shadow-sm mx-3 mx-md-auto" style="max-width:1225px;">
+  <h2 class="mb-2 box delay-1 instructor-h2" style="color:#0b03f9;">Our Instructors</h2>
+
+  <div class="slideshow-container box delay-2">
+    <div #instructorCardsWrapper class="cards-wrapper-2" id="cardsWrapper-2">
+      <div class="card instructor-card" *ngFor="let instructor of instructors">
+        <div class="position-relative">
+          <img [src]="instructor.image" class="card-img-top rounded-top" [alt]="instructor.name" />
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title mb-0">{{ instructor.name }}</h5>
+          <small class="text-muted">{{ instructor.role }}</small>
+          <div class="mt-2 small d-flex justify-content-between align-items-center px-3">
+            <span style="color:black;font-weight: bold;"><i class="bi bi-people-fill text-danger me-1"></i>{{ instructor.students }} Students</span>
+            <i class="bi bi-heart heart-icon"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button id="prevBtn" aria-label="Previous instructors">&#10094;</button>
+    <button id="nextBtn" aria-label="Next instructors">&#10095;</button>
+  </div>
+</section>
+

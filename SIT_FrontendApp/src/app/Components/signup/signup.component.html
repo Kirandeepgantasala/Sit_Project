@@ -1,0 +1,21 @@
+<div class="wrapper">
+    <div class="form signup active">
+      <header style="color:aqua">Sign-up</header>
+      <form (ngSubmit)="register()">
+        <input [(ngModel)]="user.fName" name="fName" type="text" placeholder="Full name" required />
+        <input [(ngModel)]="user.email" name="email" type="text" placeholder="Email address" required />
+        <input [(ngModel)]="user.pwd" name="pwd" type="password" placeholder="Password" required />
+  
+        <div>
+          <label class="checkbox-container">
+            <input class="custom-checkbox" type="checkbox" id="signupCheck">
+            <span class="checkmark"></span>
+          </label>
+          <label for="signupCheck" style="font-size: 17px; color:blue;">I accept all terms & conditions</label>
+        </div>
+        <input type="submit" value="Signup" />
+      </form>
+    </div>
+  </div>
+  
+

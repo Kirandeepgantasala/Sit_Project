@@ -1,0 +1,53 @@
+<header>
+    <div class="container-main">
+      <h1 id="head">Satish IT Services</h1>
+      <nav class="nav-right">
+        <ul>
+          <li><a routerLink="/home">Home</a></li>
+          <li><a routerLink="/about-us">About Us</a></li>
+          <li><a routerLink="/about-us">Services</a></li>
+          <li><a routerLink="/about-us">Contact Us</a></li>
+          <li><a routerLink="/login" class="login-button">LOGIN</a></li>
+        </ul>
+        <div class="hamburger-container" (click)="aboutUsComponent?.openNav()">
+          <input id="checkbox" type="checkbox">
+          <label class="toggle" for="checkbox">
+            <div id="bar1" class="bars"></div>
+            <div id="bar2" class="bars"></div>
+            <div id="bar3" class="bars"></div>
+          </label>
+        </div>
+      </nav>
+    </div>
+  </header>
+  
+  <router-outlet></router-outlet>
+  
+  <footer>
+      <div class="logo">
+          <h2 style="color: orange;">Satish IT Services</h2>
+          <p style="color: white;"><b><i>Engineered for Excellence-</i></b></p>
+          <p style="color: white;">To empower students with quality knowledge and guidance, ensuring they <br>  unearth and cultivate their true talents.</p>
+          <p style="color: white;"><strong>Working Hours:</strong> Mon to Sun from 6am to 9pm</p>
+      </div>
+      <div>
+          <h3>Quick Links</h3>
+          <a routerLink="/about-us">Online Training</a>
+          <a routerLink="/about-us">Internships</a>
+          <a routerLink="/about-us">Corporate Training</a>
+          <a routerLink="/about-us">Placements</a>
+      </div>
+      <div>
+          <h3>Legal</h3>
+          <a routerLink="/about-us">Privacy Policy</a>
+          <a routerLink="/about-us">Terms and Conditions</a>
+          <a routerLink="/about-us">Refund Policy</a>
+      </div>
+      <div>
+          <h3>Contact</h3>
+          <p style="color: white;">Phase 2, 1st floor, Office No. 108, Mayur Trade Center, Bus stop of Chichwad Station, Maharashtra-411019</p>
+          <p style="color: white;">Tel: +91 73874 28839</p>
+          <p style="color: white;">+91 8208017009</p>
+          <p style="color: white;">Email: sitservices89&#64;gmail.com</p>
+      </div>
+  </footer>

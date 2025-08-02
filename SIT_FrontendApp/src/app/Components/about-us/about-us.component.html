@@ -1,0 +1,191 @@
+<section>
+  <div id="overlay" [class.active]="isSideNavActive" (click)="closeNav()"></div>
+  <div id="sideNav" [class.active]="isSideNavActive">
+    <div class="logo">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/open-book--v2.png" alt="logo">
+      <h4>SIT Services</h4>
+      <span class="closebtn" (click)="closeNav()">✖</span>
+    </div>
+
+    <div class="submenu-font">
+      <a routerLink="/about-us" (click)="closeNav()">About Us</a>
+      <a routerLink="/about-us" class="toggle-submenu" (click)="toggleSubmenu($event)">Services</a>
+      <div class="submenu">
+        <a routerLink="/about-us">As Student</a>
+        <a routerLink="/about-us">As Instructor</a>
+      </div>
+      <a routerLink="/about-us" (click)="closeNav()">Contact Us</a>
+      <a routerLink="/about-us" (click)="closeNav()">Study Materials</a>
+    </div>
+
+    <div class="contact-info-sidenav">
+      <div><img class="icon" src="/SIT_FrontendApp/assets/images/Email.jpg" alt="email"/> SatishIt&#64;gmail.com</div>
+      <div><img class="icon" src="/SIT_FrontendApp/assets/images/Call.jpg" alt="phone"/> +91 1243567980</div>
+    </div>
+  </div>
+</section>
+
+<button id="scrollToTop" title="Go to top" [class.show]="isScrollToTopVisible" (click)="scrollToTop()">🡩</button>
+
+<div class="container">
+  <div class="illustration">
+    <img src="/SIT_FrontendApp/assets/images/student.png" alt="Student Group Illustration" class="box delay-1">
+  </div>
+
+  <div class="section" style="flex:1">
+    <h2 style="color:#0b03f9;font-size:40px;font-weight: bold;" class="box1 delay-2">The Satish IT Services</h2>
+    <p style="font-size:20px;" class="box2 delay-3">The Satish IT Services is a dynamic organization committed to providing comprehensive IT services, including training and placement, internship, live projects, software development. Our mission is to empower students with a robust understanding of fundamental concepts and the latest advancements in Information Technologies, enhancing their employability.<br><br> In the rapidly evolving IT landscape, staying abreast of new tools and techniques is crucial. Recognizing the technological shifts, our institute, Profound, is dedicated to updating industry professionals’ knowledge and skills through tailor-made courses.</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="card box1 delay-3" style="flex:1">
+    <img src="/SIT_FrontendApp/assets/images/mission.png" height="75px" width="150px">
+    <h2 style="font-size:40px;color:#050380; margin-left:55px;margin-top:-68px;">Mission</h2>
+    <p style="font-size:18px;">Our mission at Society Services is to empower students with quality knowledge and guidance, ensuring they unearth and cultivate their true talents. We are dedicated to providing a clear pathway for their bright careers by offering demo guidance sessions. Our focus is on delivering top-notch education, fostering intelligence, and creating opportunities that lead to fulfilling and successful careers.</p>
+  </div>
+
+  <div class="card box2 delay-4">
+    <img src="/SIT_FrontendApp/assets/images/vision.png" height="75px" width="150px">
+    <h2 style="font-size:40px;color:#050380;margin-left:55px;margin-top:-68px;">Vision</h2>
+    <p style="font-size:18px;">Our vision is to be a beacon of support for students, particularly those with untapped potential,Society Services aims to be a catalyst for positive change, bridging the gap between talent and opportunity. Through our efforts, we envision a society where every student has the resources and guidance needed to excel in the job market and shape a promising future.</p>
+  </div>
+</div>
+<br><br>
+
+<section style="padding: 30px; background: #f5f5f5;">
+  <h2 style="color:#0b03f9;font-size: 35px;font-weight: bold; text-align: center;" class="box delay-1">What is our Speciality</h2>
+  <div class="grid-container">
+    <div class="speciality-box box1 delay-2">
+      <img src="/SIT_FrontendApp/assets/images/goal.jpeg" class="goal" alt="Objective Icon">
+      <h3>Objectives</h3>
+      <p>Clearly understand your goals and what you aim to achieve during the internship.</p>
+    </div>
+
+    <div class="speciality-box box2 delay-3">
+      <img src="/SIT_FrontendApp/assets/images/goal.jpeg" alt="Industry Research Icon">
+      <h3>Industry Research</h3>
+      <p>Familiarize yourself with the industry, company, and its competitors.</p>
+    </div>
+
+    <div class="speciality-box box1 delay-2">
+      <img src="/SIT_FrontendApp/assets/images/goal.jpeg" alt="Professionalism Icon">
+      <h3>Professionalism</h3>
+      <p>Maintain a professional demeanor in communication and behavior.</p>
+    </div>
+
+    <div class="speciality-box box2 delay-3">
+      <img src="/SIT_FrontendApp/assets/images/goal.jpeg" alt="Communication Skills Icon">
+      <h3>Communication Skills</h3>
+      <p>Clearly convey ideas and listen actively to others.</p>
+    </div>
+
+    <div class="speciality-box box1 delay-2">
+      <img src="/SIT_FrontendApp/assets/images/goal.jpeg" alt="Team Collaboration Icon">
+      <h3>Team Collaboration</h3>
+      <p>Work well with team members and contribute positively to the team.</p>
+    </div>
+
+    <div class="speciality-box box2 delay-3">
+      <img src="/SIT_FrontendApp/assets/images/goal.jpeg" alt="Professional Development Icon">
+      <h3>Professional Development</h3>
+      <p>Identify areas for improvement and actively work on enhancing your skills.</p>
+    </div>
+
+    <div class="speciality-box box1 delay-2">
+      <img src="/SIT_FrontendApp/assets/images/goal.jpeg" alt="Career Exploration Icon">
+      <h3>Career Exploration</h3>
+      <p>Use the internship as an opportunity to explore your career interests and aspirations.</p>
+    </div>
+
+    <div class="speciality-box box2 delay-3">
+      <img src="/SIT_FrontendApp/assets/images/goal.jpeg" alt="Live Project Icon">
+      <h3>Live Project</h3>
+      <p>Get exposure to live project while in your internship.</p>
+    </div>
+  </div>
+</section>
+<section class="achievement-section">
+  <h2 style="color:#0b03f9; font-size: 35px; font-weight: bold; text-align: center;" class="box delay-1">Our Achievement</h2>
+  <div class="achievement-box">
+    <div class="box1 delay-1">
+      <h3>5,000+</h3>
+      <p>Active Students</p>
+    </div>
+    <div class="box delay-1">
+      <h3>12+</h3>
+      <p>Total Courses</p>
+    </div>
+    <div class="box delay-1">
+      <h3>2+</h3>
+      <p>Instructors</p>
+    </div>
+    <div class="box2 delay-1">
+      <h3>100%</h3>
+      <p>Satisfaction rate</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding: 20px 20px; background: white;">
+  <h2 style="color:#0b03f9;font-size: 35px;font-weight: bold; text-align: center;" class="box delay-1">Grow with us</h2>
+  <div style="display: flex; flex-wrap: wrap; align-items: center; margin-top: 10px;">
+    <div style="flex: 1;width: 280px;margin-left: 70px;">
+      <p style="font-size: 25px;" class="box1 delay-2">Hi Guys!<br />
+        Welcome to The SIT<br />
+        I am <strong>Shital Patil</strong> (MTech in CSE, SGGS College Nanded).<br />
+        I am Corporate trainer having 7+ yrs of experience in:<br />
+        <em>HCL, AMDOCS, CAPGEMINI, TCS, VOLKSWAGEN</em></p>
+
+      <ul style="list-style: none; padding-left: 0; font-size:25px;">
+        <li class="box1 delay-1"><b style="color: #25d366;">✔</b> Course completion certificate</li>
+        <li class="box1 delay-2"><b style="color: #25d366;">✔</b> Internship Letter</li>
+        <li class="box1 delay-3"><b style="color: #25d366;">✔</b> Work on Live Industry Projects</li>
+        <li class="box1 delay-4"><b style="color: #25d366;">✔</b> Placement assistance</li>
+        <li class="box1 delay-1"><b style="color: #25d366;">✔</b> Weekly Expert session</li>
+        <li class="box1 delay-2"><b style="color: #25d366;">✔</b> Weekly exam</li>
+        <li class="box1 delay-3"><b style="color: #25d366;">✔</b> Mock Interviews</li>
+        <li class="box1 delay-4"><b style="color: #25d366;">✔</b> MCQ preparation</li>
+        <li class="box1 delay-1"><b style="color: #25d366;">✔</b> Soft skills and aptitude session</li>
+        <li class="box1 delay-2"><b style="color: #25d366;">✔</b> Resume building session</li>
+      </ul>
+    </div>
+    <div style="flex: 1;text-align: center;">
+      <img src="/SIT_FrontendApp/assets/images/education.jpeg" alt="grow illustration" height="500px" width="600px" class="box2 delay-3" />
+    </div>
+  </div>
+</section>
+
+<section style="background-color: #f9f9f9; padding: 60px 20px;">
+  <div style="max-width: 1200px; margin: auto; text-align: center;">
+    <h2 style="color:#0b03f9;font-size: 35px;font-weight: bold; text-align: center;" class="box delay-1">Student Feedbacks</h2>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+
+      <div class="feedback-box box1 delay-1" id="c-scale">
+        <p class="font1">“You have guided me through the entire internship process with patience. The content was comprehensive and the feedback I received helped me improve a lot. Thank you SIT!”</p>
+        <p class="font3">- Aishwarya Pawar</p>
+      </div>
+
+      <div class="feedback-box box delay-2" id="c-scale">
+        <p class="font1">“Dear Shital Ma’am, your teaching is so impactful and easy to understand. I’m grateful for the lessons you've taught me and the career direction you provided.”</p>
+        <p class="font3">- ShriKrishna Shinde</p>
+      </div>
+
+      <div class="feedback-box box2 delay-3" id="c-scale">
+        <p class="font1">“The course was rich in practical exposure. The online content was easy to follow, and I got to work on real-time projects. Great support from the SIT team!”</p>
+      <p class="font3">- Rohit Patil</p>
+      </div>
+      <div class="feedback-box box1 delay-4" id="c-scale">
+          <p class="font1">“Satish IT Services is an exceptional institute.
+The instructors are not only highly knowledgeable but also incredibly approachable and dedicated to ensuring that every student understands the material thoroughly.”</p>
+          <p class="font3">- Rutuja Kulkarni</p>
+      </div>
+        <div class="feedback-box box2 delay-5" id="c-scale">
+          <p class="font1">“My experience with Satish IT Services is going excellent. The mentors are highly skilled and effective in their teaching, making complex concepts easy to understand.”</p>
+          <p class="font3">- Vishwa Kumar</p>
+      </div>
+
+    </div>
+  </div>
+</section>

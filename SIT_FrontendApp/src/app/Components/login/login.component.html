@@ -1,0 +1,18 @@
+<div class="wrapper">
+    <div class="switcher">
+      <span id="loginTab" class="active">Login</span>
+      <span id="signupTab">Sign-up</span>
+    </div>
+  <div class="form login active">
+    <header>Login</header>
+    <form (ngSubmit)="login()">
+      <input [(ngModel)]="user.email" name="email" type="text" placeholder="Email address" required />
+      <input [(ngModel)]="user.pwd" name="pwd" type="password" placeholder="Password" required />
+      <a routerLink="/forgot-password" id="toForgot" class="bigfont" style="color:green">Forgot password?</a>
+      <input type="submit" value="Login" />
+      <div class="signup-link">
+                Not a member? <a routerLink="/register" id="a" style="cursor: pointer;">Sign-up now</a>
+      </div>
+    </form>
+  </div>
+

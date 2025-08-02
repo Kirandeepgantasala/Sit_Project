@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;45-SBMS-Workspace&apos;" deleteContents="false" description="Delete resource &apos;45-SBMS-Workspace&apos;" element1="/45-SBMS-Workspace" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1750924170003"/>
+</session>

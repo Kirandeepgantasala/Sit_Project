@@ -1,0 +1,159 @@
+<section>
+  <div id="overlay" #overlayElement [style.display]="isSideNavActive ? 'block' : 'none'" (click)="closeNav()"></div>
+
+  <div id="sideNav" #sideNavElement [class.active]="isSideNavActive">
+    <div class="logo">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/open-book--v2.png" alt="logo">
+      <h4>SIT Services</h4>
+      <span class="closebtn" (click)="closeNav()">✖</span>
+    </div>
+
+    <div class="submenu-font">
+      <a routerLink="/about-us">About Us</a>
+      <a routerLink="/services" class="toggle-submenu" (click)="toggleSubmenu($event)">Services</a>
+      <div class="submenu">
+      <a routerLink="/services/student">As Student</a>   
+      <a routerLink="/services/instructor">As Instructor</a> </div>
+      <a routerLink="/contact-us">Contact Us</a>
+      <a routerLink="/study-materials">Study Materials</a>
+    </div>
+
+    <div class="contact-info-sidenav">
+      <p><img class="icon" src="assets/images/Email.jpg" alt="email"/> SatishIt&#64;gmail.com</p>
+      <p><img class="icon" src="assets/images/Call.jpg" alt="phone"/> +91 1243567980</p>
+    </div>
+  </div>
+</section>
+
+<button #scrollToTopButton [class.show]="showScrollButton" (click)="scrollToTop()" title="Go to top">🡩</button>
+
+
+<section class="contact-section">
+  <div class="overlay">
+    <div class="content box delay-1">
+      <h1><i style="color:orange">Contact</i> <i style="color:white;"> & Join Together</i></h1>
+      <p style="color:rgb(209, 203, 203);" id="Text" #textElement>{{ typedText }}</p>
+    </div>
+  </div>
+</section>
+
+<section style="background: #f5f5f5;">
+  <div class="container box1 delay-2">
+    <img src="assets/images/Contact us2.jpg" class="contact-img">
+    <div class="contact-info">
+      <h2><i style="color:orange;font-size:27px;">Reach</i> & Get In Touch With Us</h2>
+      <i style="font-size: larger;color: black;">We would love to hear from you ! </i>
+      <div class="info-block">
+        <h4 style="font-size:20px;"><i class="icon"><img src="assets/images/Location.png"/></i> Location</h4>
+        <p style="font-size:17px;margin-left: 25px;">1st floor,Ofice No.108 Mayur Trade Center,
+          Bus stop of Chichwad Station-Maharashtra-411019</p>
+      </div>
+      <div class="info-block">
+        <h4 style="font-size: 20px;"><i class="icon"><img src="assets/images/Email.png"/></i> Email us</h4>
+        <p style="font-size:17px;margin-left: 25px;">sitservices89&#64;gmail.com<br>accounts&#64;satishitservices.com</p>
+      </div>
+      <div class="info-block">
+        <h4 style="font-size:20px;"><i class="icon"><img src="assets/images/Call.png"/></i> Call us</h4>
+        <p style="font-size:17px;margin-left: 25px;">+91 73874 28839<br>+91 93078 51979<br>+91 82080 17009</p>
+      </div>
+      <div class="social-media">
+        <h4 style="font-size:20px;">Follow our social media</h4>
+        <div class="social-icons">
+          <a href="#"><img src="assets/images/Facebook.jpg"/></a>
+          <a href="#"><img src="assets/images/Utube.jpg"/></a>
+          <a href="#"><img src="assets/images/instagram.jpg"/></a>
+          <a href="#"><img src="assets/images/Twitter.jpg"/></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <h2 style="font-size:27px;margin-left: 12px;">Send a message</h2>
+      <form>
+        <div class="form-row">
+          <input type="text" placeholder="Name">
+        </div>
+        <div class="form-row">
+          <input type="text" placeholder="Phone">
+          <input type="email" placeholder="Email">
+        </div>
+        <input type="text" placeholder="Subject"><br>
+        <textarea placeholder="Message"></textarea>
+
+        <button>
+          <div class="svg-wrapper-1">
+            <div class="svg-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                <path fill="none" d="M0 0h24v24H0z"></path>
+                <path fill="currentColor" d="M1.946 9.315c-.522-.174-.527-.455.01-.634l19.087-6.362c.529-.176.832.12.684.638l-5.454 19.086c-.15.529-.455.547-.679.045L12 14l6-8-8 6-8.054-2.685z"></path>
+              </svg>
+            </div>
+          </div>
+          <span style="font-size: 27px;">Send</span>
+        </button>
+      </form>
+    </div>
+  </div><br><br>
+
+  <div class="map-container box2 delay-3" id="c-scale">
+    <div class="map-card">
+      <h2>Kesar High Street</h2>
+      <p class="address">
+        Jadhewwadi Rd, Borade Vasti, Moshi,<br>
+        Pimpri-Chinchwad, Maharashtra 412105
+      </p>
+      <div class="rating-section">
+        <span class="rating">4.6</span>
+        <span class="stars">★★★★★</span>
+        <a href="#">121 reviews</a>
+      </div>
+      <div class="links">
+        <a href="https://maps.google.com/maps?q=Kesar+High+Street,+Jadhewwadi+Rd,+Borade+Vasti,+Moshi,+Pimpri-Chinchwad,+Maharashtra+412105" target="_blank">View larger map</a>
+        <a href="https://maps.google.com/maps?q=Kesar+High+Street,+Jadhewwadi+Rd,+Borade+Vasti,+Moshi,+Pimpri-Chinchwad,+Maharashtra+412105&dirflg=d" class="directions" target="_blank">Directions</a>
+      </div>
+    </div>
+
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3779.648074694464!2d73.8698188148972!3d18.61869898739199!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c0022d4f2913%3A0xb304c4f3f3e1b0b!2sKesar%20High%20Street!5e0!3m2!1sen!2sin!4v1678901234567!5m2!1sen!2sin"
+      width="600"
+      height="450"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div><br><br>
+</section>
+
+<div class="whatsapp-button" id="c-scale">
+  <a href="https://wa.me/917387428839" target="_blank" style="font-size: larger;">WhatsApp</a>
+</div>
+
+<footer>
+  <div class="logo">
+    <h2 style="color: orange;">Satish IT Services</h2>
+    <p><b><i>Engineered for Excellence-</i></b></p>
+    <p>To empower students with quality knowledge and guidance, ensuring they <br> unearth and cultivate their true talents.</p>
+    <p><strong>Working Hours:</strong> Mon to Sun from 6am to 9pm</p>
+  </div>
+  <div>
+    <h3>Quick Links</h3>
+    <a href="#">Online Training</a>
+    <a href="#">Internships</a>
+    <a href="#">Corporate Training</a>
+    <a href="#">Placements</a>
+  </div>
+  <div>
+    <h3>Legal</h3>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms and Conditions</a>
+    <a href="#">Refund Policy</a>
+  </div>
+  <div>
+    <h3>Contact</h3>
+    <p>Phase 2, 1st floor, Office No. 108, Mayur Trade Center, Bus stop of Chichwad Station, Maharashtra-411019</p>
+    <p>Tel: +91 73874 28839</p>
+    <p>+91 8208017009</p>
+    <p>Email: sitservices89&#64;gmail.com</p>
+  </div>
+</footer>
